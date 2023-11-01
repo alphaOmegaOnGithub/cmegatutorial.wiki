@@ -9,5 +9,5 @@
 - 4 [Cloud Platforms]()
   * 1) [Docker](https://www.docker.com/101-tutorial/)
     * a) [Docker Desktop](https://www.docker.com/blog/getting-started-with-docker-desktop/)
-  * 2) [Docker Compose](https://docs.docker.com/compose/)
+    * b) [Docker Compose](https://docs.docker.com/compose/)
   * 2) [Kubernetes](https://kubernetes.io/)
