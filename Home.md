@@ -10,4 +10,4 @@
 # Design
 # Links
 # Ontologies
-# Tutorials
+[Tutorials] (https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Tutorial)
