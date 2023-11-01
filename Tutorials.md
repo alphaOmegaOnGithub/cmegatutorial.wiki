@@ -1,4 +1,4 @@
-# Tutorial
+# Tutorials
 - 1 [Data Science](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science) 
 - 2 [Programming Languages]() 
 - 3 [Design Patterns]()
