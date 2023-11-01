@@ -1,8 +1,8 @@
 **Welcome to the cmegatutorial wiki!**
 # Architecture
-## IMS - Information Management Systems
-## ECM - Enterprise Content Management Systems
-## Information Governance Management Systems   
+## IMS  - Information Management Systems
+## ECM  - Enterprise Content Management Systems
+## IGMS - Information Governance Management Systems   
 ### Records Management  
 ### eDiscovery  
 ### Case Mangement     
