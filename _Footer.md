@@ -1,1 +1,1 @@
-Footer
+A home for megaco's information link collection
