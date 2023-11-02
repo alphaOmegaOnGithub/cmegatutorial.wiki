@@ -14,4 +14,5 @@
 # Development
 # Links
 # Ontologies
+# Standards
 # [Tutorials](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Tutorials)
