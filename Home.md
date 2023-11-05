@@ -1,5 +1,5 @@
-**Welcome to the cmegatutorial wiki!**
-# Architecture
+# **Welcome to the mega link collection **
+## Architecture
 * [IMS  - Information Management Systems]()
 * [ECM  - Enterprise Content Management Systems]()
   * [CMIS - Content Management Interoperability Services ](http://docs.oasis-open.org/cmis/CMIS/v1.1/CMIS-v1.1.html)
@@ -10,9 +10,9 @@
  * [Records Management]()  
  * [eDiscovery]()  
  * [Case Mangement]()     
-# Design
-# Development
-# Links
-# Ontologies
-# Standards
-# [Tutorials](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Tutorials)
+## Design
+## Development
+## Links
+## [Ontologies](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Ontologies)
+## Standards
+## [Tutorials](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Tutorials)
