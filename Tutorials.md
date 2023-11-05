@@ -2,7 +2,7 @@
 - 1 [Data Science](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science) 
 - 2 [Programming Languages]() 
 - 3 [Design Patterns]()
-  - a) [Ontotology Design Patterns]()
+  - a) [Ontology Design Patterns](http://ontologydesignpatterns.org/wiki/Ontology:Main)
   - b) [Software Design Patterns]()
   - c) [Cloud Computing Design Patterns]()
   - d) [Kubernetes Patterns]()
