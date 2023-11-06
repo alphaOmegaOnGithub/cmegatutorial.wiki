@@ -6,3 +6,7 @@
 * [Python](https://www.w3schools.com/python/)
 * [Dublin Core Meta Data Standards](https://www.dublincore.org/resources/userguide/publishing_metadata/#dcterms:date)
 * [OWL Best Practices](https://www.michaeldebellis.com/post/owl-best-practices-implementing-n-ary-relations)
+* [Ontologies FIBO ](https://github.com/edmcouncil/fibo)
+* [Ansible Creating a GCP Cluster ](https://docs.ansible.com/ansible/2.9/modules/gcp_container_cluster_module.html)
+* [Ansible Create a K8s Cluster Deployment](https://www.redhat.com/en/blog/easy-bare-metal-cluster-deployment-acm-console)
+* [Ansible Network Best Practices](https://docs.ansible.com/ansible/latest/network/user_guide/network_best_practices_2.5.html)
