@@ -10,4 +10,5 @@
   * 1) [Docker](https://www.docker.com/101-tutorial/)
     * a) [Docker Desktop](https://www.docker.com/blog/getting-started-with-docker-desktop/)
     * b) [Docker Compose](https://docs.docker.com/compose/)
+      * [Tutorial: Run multiple containers with docker compose](https://www.freecodecamp.org/news/run-multiple-containers-with-docker-compose/) 
   * 2) [Kubernetes](https://kubernetes.io/)
