@@ -7,7 +7,7 @@
   * [IBM ECM & Governance Services](https://www.ibm.com/cloud/architecture/architectures/contentManagementdomain/reference-architecture/)
   * [Microsoft Enterprise Content Management ](https://learn.microsoft.com/en-us/sharepoint/dev/scenario-guidance/enterprise-content-management)
 * [IGMS - Information Governance Management Systems]()   
-  * [Records Management]()  
+  * [Records Management services](http://www.omg.org/spec/RMS/1.0/)  
   * [eDiscovery]()  
   * [Case Mangement]()     
 ### Design
