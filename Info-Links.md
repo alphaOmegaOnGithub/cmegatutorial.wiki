@@ -4,3 +4,4 @@
 * [rCharts](https://r-charts.com/)
 * [rMaps](http://rmaps.github.io/)
 * [Python](https://www.w3schools.com/python/)
+# [Dublin Core Meta Data Standards](https://www.dublincore.org/resources/userguide/publishing_metadata/#dcterms:date)
