@@ -4,7 +4,7 @@
 ### [Design](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science)
 ### [Development](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Development)
 ### [Ontologies](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Ontologies)
-### [Standards]()
+### [Standards](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Standards)
 ### [Tutorials](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Tutorials)
 ***
 ### [Links]()
