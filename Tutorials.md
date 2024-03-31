@@ -1,6 +1,15 @@
 # Tutorials
 - 1 [Data Science](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science) 
 - 2 [Programming Languages]() 
+  * a) [C++](tbd)
+  * b) [Java](tbd)
+  * c) [Java Script](tbd) [Elm](tbd)
+  * d) [Python](tbd)
+  * e) [Go](tbd)
+  * f) [Rust](tbd)
+  * g) [yaml](tbd) [Docker compose] (https://docs.docker.com/get-started/); [Kubernetes ] (https://kubernetes.io/) [ Ansible ] (https://docs.ansible.com/ansible/latest/index.html)  [ Vagrant ] (https://www.vagrantup.com) 
+  * h) [TOSCA](tbd) 
+
 - 3 [Design Patterns]()
   - a) [Ontology Design Patterns](http://ontologydesignpatterns.org/wiki/Ontology:Main)
   - b) [Software Design Patterns]()
