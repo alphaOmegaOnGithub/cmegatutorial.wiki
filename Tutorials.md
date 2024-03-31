@@ -27,16 +27,16 @@
       - [introduction-to-k8s-patterns](https://www.redhat.com/en/topics/cloud-native-apps/introduction-to-kubernetes-patterns)
       - [K8s Operator Patterns](https://kubernetes.io/docs/concepts/extend-kubernetes/operator/)
       - [K8s configuration-patterns](https://developers.redhat.com/blog/2021/04/28/kubernetes-configuration-patterns-part-1-patterns-for-kubernetes-primitives)
-      - [K8s Patterns Examples](https://github.com/k8spatterns/examples)
 
 - 4 [Cloud Platforms]()
   * 1) [Docker](https://www.docker.com/101-tutorial/)
-    * a) [Docker Desktop](https://www.docker.com/blog/getting-started-with-docker-desktop/)
-    * b) [Docker Compose](https://docs.docker.com/compose/)
-      * [Tutorial: Multiple containers with docker compose](https://www.freecodecamp.org/news/run-multiple-containers-with-docker-compose/) 
+     * a) [Docker Desktop](https://www.docker.com/blog/getting-started-with-docker-desktop/)
+     * b) [Docker Compose](https://docs.docker.com/compose/)
+       * [Tutorial: Multiple containers with docker compose](https://www.freecodecamp.org/news/run-multiple-containers-with-docker-compose/) 
   * 2) [Kubernetes](https://kubernetes.io/)
-    * a) [Cheph-Rook-IX](https://iX6/2022)  
-        *[Rook-IO](https://rook.io/) 
-    * b) [Loghorn](https://longhorn.io/)  
+     * [K8s Patterns Examples](https://github.com/k8spatterns/examples)
+     * a) [Cheph-Rook-IX](https://iX6/2022)  
+        * [Rook-IO](https://rook.io/) 
+     * b) [Loghorn](https://longhorn.io/)  
 
       
