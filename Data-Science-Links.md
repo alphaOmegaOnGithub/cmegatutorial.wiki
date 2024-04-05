@@ -1,1 +1,3 @@
-# Data Science
+1 [Data Science](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science) [IX1-24](https://www.heise.de/select/ix/2024/1/softlinks/zntt?wt_mc=pred.red.ix.ix012024.118.softlink.softlink)
+* a) [Image Generator (SDXL)](https://stability.ai/stable-diffusion)
+* b) [Colab Pro notebook](https://colab.research.google.com/github/TheLastBen/fast-stable-diffusion/blob/main/fast_stable_diffusion_AUTOMATIC1111.ipynb)
