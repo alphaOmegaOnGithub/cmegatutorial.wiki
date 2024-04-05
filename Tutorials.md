@@ -60,4 +60,4 @@
      * d) [libvirt](https://en.wikipedia.org/wiki/Libvirt)
      * e) [Virtual Box](https://en.wikipedia.org/wiki/VirtualBox)
      * f) [LXC](https://en.wikipedia.org/wiki/LXC)
-     * g) [IBM AIX Workload partitions]([AIX](https://en.wikipedia.org/wiki/AIX) [Workload Partitions](https://en.wikipedia.org/wiki/Workload_Partitions))
+     * g) [IBM AIX Workload partitions](https://en.wikipedia.org/wiki/Workload_Partitions)
