@@ -1,5 +1,5 @@
 # Tutorials
-- 2 [Programming Languages]() 
+* ### Programming Languages
   * a) [C++](https://cplusplus.com/)
   * b) [Java](https://dev.java/learn/)
   * c) [Java Script](https://www.w3schools.com/Js/) 
@@ -14,7 +14,7 @@
       * [Ansible](https://docs.ansible.com/ansible/latest/index.html)  
       * [Vagrant](https://www.vagrantup.com) 
   * h) [TOSCA](tbd) 
-- 3 [Design Patterns]()
+* ### [Design Patterns]()
   - a) [Ontology Design Patterns](http://ontologydesignpatterns.org/wiki/Ontology:Main)
   - b) [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
       - [Refactoring Design Patterns](https://refactoring.guru/design-patterns)
