@@ -17,7 +17,6 @@
       * [Ansible](https://docs.ansible.com/ansible/latest/index.html)  
       * [Vagrant](https://www.vagrantup.com) 
   * h) [TOSCA](tbd) 
-
 - 3 [Design Patterns]()
   - a) [Ontology Design Patterns](http://ontologydesignpatterns.org/wiki/Ontology:Main)
   - b) [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
@@ -29,7 +28,6 @@
       - [introduction-to-k8s-patterns](https://www.redhat.com/en/topics/cloud-native-apps/introduction-to-kubernetes-patterns)
       - [K8s Operator Patterns](https://kubernetes.io/docs/concepts/extend-kubernetes/operator/)
       - [K8s configuration-patterns](https://developers.redhat.com/blog/2021/04/28/kubernetes-configuration-patterns-part-1-patterns-for-kubernetes-primitives)
-
 - 4 [Cloud Platforms]()
   * 1) [Docker](https://www.docker.com/101-tutorial/)
      * a) [Docker Desktop](https://www.docker.com/blog/getting-started-with-docker-desktop/)
@@ -40,5 +38,21 @@
      * a) [Cheph-Rook-IX](https://iX6/2022)  
         * [Rook-IO](https://rook.io/) 
      * b) [Loghorn](https://longhorn.io/)  
-
-      
+- 4 [Web Tools]() 
+     * a) [Traefik](https://github.com/traefik/traefik)
+     * b) [Nginx](https://nginx.org/en/)
+     * c) [Apache](https://apache.org/)
+- 5 [Web Application Server](https://en.wikipedia.org/wiki/Application_server) 
+     * a) [Tomcat]()
+     * b) [JBOSS]()
+     * c) [Liberty]()
+     * c) [Websphere]()
+- 6 [ECM Systems](https://en.wikipedia.org/wiki/Enterprise_content_management) 
+     * a) [Alfresco ACS]()
+     * b) [IBM Enterprise Content Manager]()
+     * c) [IBM Enterprise Filenet]()
+     * d) [IBM Enterprise Ondemand]()
+     * e) [OpenText]()
+     * f) [Office365]()
+     * g) [Oracle EMC]()
+     * h) [CMIS -Content_Management_Interoperability_Services ](https://en.wikipedia.org/wiki/Content_Management_Interoperability_Services
