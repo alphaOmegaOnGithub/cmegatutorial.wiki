@@ -4,7 +4,7 @@
   * [rCharts](https://r-charts.com/) \
   * [rMaps](http://rmaps.github.io/)\
   * [Python](https://www.w3schools.com/python/)\
-  * [Explorative Datenanalyse mit großen Sprachmodelle Python](https://ix.dezwgc)\
+  * [Explorative Datenanalyse mit großen Sprachmodelle Python](http://ix.de/zwgc)\
     - [VannaAI](https://vanna.ai)
     - [LangChain](https://www.langchain.com/)
     - [PandasAI](https://docs.pandas-ai.com/en/latest/) 
