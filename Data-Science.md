@@ -5,6 +5,7 @@
   * [rMaps](http://rmaps.github.io/)\
   * [Python](https://www.w3schools.com/python/)\
   * [Explorative Datenanalyse mit großen Sprachmodelle Python](http://ix.de/zwgc)\
+    - [Victor Dibias LIDA](https://github.com/Microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs) 
     - [VannaAI](https://vanna.ai)
     - [LangChain](https://www.langchain.com/)
     - [PandasAI](https://docs.pandas-ai.com/en/latest/) 
