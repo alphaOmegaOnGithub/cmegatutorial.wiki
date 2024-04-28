@@ -5,7 +5,7 @@
   * [rMaps](http://rmaps.github.io/)
   * Python Tutorial [Python](https://www.w3schools.com/python/)
     - Python SQL Toolkit and Object Relational Mapper - [SQLAchemy](https://www.sqlalchemy.org/) 
-  * [Explorative Datenanalyse mit großen Sprachmodelle Python](http://ix.de/zwgc)\
+  * [Explorative data analysis with large language models (LLM) using Python](http://ix.de/zwgc)\
     - [Victor Dibias LIDA](https://github.com/Microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs) 
     - [VannaAI](https://vanna.ai)
     - [LangChain](https://www.langchain.com/)
