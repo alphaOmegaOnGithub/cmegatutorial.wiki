@@ -1,9 +1,10 @@
 ## [Data Science Links](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science-Links)
 ## Data Science Tools
-  * [Shiny RStudio](https://www.rstudio.com/products/shiny/) \
-  * [rCharts](https://r-charts.com/) \
-  * [rMaps](http://rmaps.github.io/)\
-  * [Python](https://www.w3schools.com/python/)\
+  * [Shiny RStudio](https://www.rstudio.com/products/shiny/)
+  * [rCharts](https://r-charts.com/)
+  * [rMaps](http://rmaps.github.io/)
+  * Python Tutorial [Python](https://www.w3schools.com/python/)
+    - Python SQL Toolkit and Object Relational Mapper - [SQLAchemy](https://www.sqlalchemy.org/) 
   * [Explorative Datenanalyse mit großen Sprachmodelle Python](http://ix.de/zwgc)\
     - [Victor Dibias LIDA](https://github.com/Microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs) 
     - [VannaAI](https://vanna.ai)
