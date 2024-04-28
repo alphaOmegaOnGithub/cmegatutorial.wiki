@@ -3,7 +3,11 @@
 * [Automatic Certificate Management Environment (ACME](https://en.wikipedia.org/wiki/Automatic_Certificate_Management_Environment)
   * [Smallstep](https://smallstep.com/) 
   * [Certbot](https://certbot.eff.org/)
-  * [Opnessl](https://www.openssl.org/) 
+  * [Openssl](https://www.openssl.org/)
+* Cyberattack analysis tools 
+  - Active Directory analysis [IX-03-24](https://ix.de/zcsw)
+  - [Bloodhound](https://support.bloodhoundenterprise.io/hc/en-us) - [YouTube seminar](https://www.youtube.com/watch?v=YqTkSonRFKA) 
+  - Getting started with cypher [neoj](https://neo4j.com/docs/getting-started/appendix/tutorials/guide-cypher-basics/) 
 * ### Programming Languages
   * a) [C++](https://cplusplus.com/)
   * b) [Java](https://dev.java/learn/)
