@@ -1,9 +1,10 @@
 ## Tutorials category list 
 * ### Security technology 
-* [Automatic Certificate Management Environment (ACME](https://en.wikipedia.org/wiki/Automatic_Certificate_Management_Environment)
-  * [Smallstep](https://smallstep.com/) 
-  * [Certbot](https://certbot.eff.org/)
-  * [Openssl](https://www.openssl.org/)
+* Automatic Certificate Management Environment 
+  * Wikipedia [ACME](https://en.wikipedia.org/wiki/Automatic_Certificate_Management_Environment)
+  * Smallstep [Smallstep](https://smallstep.com/) 
+  * Certbot [Certbot](https://certbot.eff.org/)
+  * Openssl [Openssl](https://www.openssl.org/)
 * Cyberattack analysis tools 
   - Active Directory analysis [IX-03-24](https://ix.de/zcsw)
   - [Bloodhound](https://support.bloodhoundenterprise.io/hc/en-us) - [YouTube seminar](https://www.youtube.com/watch?v=YqTkSonRFKA) 
@@ -23,7 +24,7 @@
       * [Ansible](https://docs.ansible.com/ansible/latest/index.html)  
       * [Vagrant](https://www.vagrantup.com) 
   * h) [TOSCA](tbd) 
-* ### [Design Patterns]()
+* ### Architecture Design (Design Patterns)
   - a) [Ontology Design Patterns](http://ontologydesignpatterns.org/wiki/Ontology:Main)
   - b) [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
       - [Refactoring Design Patterns](https://refactoring.guru/design-patterns)
@@ -34,7 +35,7 @@
       - [introduction-to-k8s-patterns](https://www.redhat.com/en/topics/cloud-native-apps/introduction-to-kubernetes-patterns)
       - [K8s Operator Patterns](https://kubernetes.io/docs/concepts/extend-kubernetes/operator/)
       - [K8s configuration-patterns](https://developers.redhat.com/blog/2021/04/28/kubernetes-configuration-patterns-part-1-patterns-for-kubernetes-primitives)
-* ### [Cloud Platforms]()
+* ### Cloud Platforms
   * 1) [Docker](https://www.docker.com/101-tutorial/)
      * a) [Docker Desktop](https://www.docker.com/blog/getting-started-with-docker-desktop/)
      * b) [Docker Compose](https://docs.docker.com/compose/)
@@ -44,7 +45,7 @@
      * a) [Cheph-Rook-IX](https://iX6/2022)  
         * [Rook-IO](https://rook.io/) 
      * b) [Loghorn](https://longhorn.io/)  
-* ### [ECM Systems](https://en.wikipedia.org/wiki/Enterprise_content_management) 
+* ### ECM Systems [ECM-wiki](https://en.wikipedia.org/wiki/Enterprise_content_management) 
      * a) [Alfresco ACS]()
      * b) [IBM Enterprise Content Manager]()
      * c) [IBM Enterprise Filenet]()
@@ -53,18 +54,18 @@
      * f) [Office365]()
      * g) [Oracle EMC]()
      * h) [CMIS - Content_Management_Interoperability_Services](https://en.wikipedia.org/wiki/Content_Management_Interoperability_Services)
-* ### [Tools]() 
+* ### Tools
      * a) [NIX](https://nixos.org/)
-* ### [Web Tools]() 
+* ### Web Tools
      * a) [Traefik](https://github.com/traefik/traefik)
      * b) [Nginx](https://nginx.org/en/)
      * c) [Apache](https://apache.org/)
-* ### [Web Application Server](https://en.wikipedia.org/wiki/Application_server) 
+* ### Web Application Server [WebAppServer](https://en.wikipedia.org/wiki/Application_server) 
      * a) [Tomcat]()
      * b) [JBOSS]()
      * c) [Liberty]()
      * c) [Websphere]()
-* ### [Virtulization Systems](https://en.wikipedia.org/wiki/Hardware_virtualization)  
+* ### Virtulization, Containerization [Virtulization Systems](https://en.wikipedia.org/wiki/Hardware_virtualization)  
      * a) [VMWare ESX](https://en.wikipedia.org/wiki/VMware_ESXi)
      * b) [ProxMox](https://pve.proxmox.com/wiki/Main_Page)
      * c) [KVM](https://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine),[QEMU](https://en.wikipedia.org/wiki/QEMU) 
@@ -72,3 +73,5 @@
      * e) [Virtual Box](https://en.wikipedia.org/wiki/VirtualBox)
      * f) [LXC](https://en.wikipedia.org/wiki/LXC)
      * g) [IBM AIX Workload partitions](https://en.wikipedia.org/wiki/Workload_Partitions)
+* ### Analyzing, Collecting, Monitoring
+     * [OpenTelemetry](https://opentelemetry.io/)
