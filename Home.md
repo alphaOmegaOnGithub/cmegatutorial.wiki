@@ -19,4 +19,4 @@
   - Fine Tuning LLM for Enterprise: [arxiv](https://arxiv.org/abs/2404.10779)
   - Redefining Information Retrieval of Structured Database via Large Language Models  [arxiv](https://arxiv.org/abs/2405.05508)
   - Observability [](https://arxiv.org/abs/2403.00633v1) 
-  - Vektorsuche: Qdrant und PostgreSQL im Vergleich [ix.05](ix.de/zru8)
+  - Vektorsuche: Qdrant und PostgreSQL im Vergleich [ix.05](ix.de/zru8) [github](https://github.com/ix-magazin/Qdrant_und_PostgreSQL_im_Vergleich)
