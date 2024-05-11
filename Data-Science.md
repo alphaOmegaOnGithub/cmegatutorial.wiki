@@ -1,4 +1,5 @@
 ## [Data Science Links](https://github.com/alphaOmegaOnGithub/cmegatutorial/wiki/Data-Science-Links)
+  ### AI & ML [AI news](https://www.artificialintelligence-news.com/2024/05/08/accelerating-ml-application-development-production-ready-airflow-integrations-with-critical-ai-tools/)
 ## Securing data quality in data lakes
   * by Christian Del Monte (ix.24.02.p102 
   Without metadata, little can be done with the information collected in data lakes. The observability tool [OpenTelemetry](https://opentelemetry.io/) helps manage metadata and monitor its quality.
